@@ -1,8 +1,10 @@
 name: Deploy dashboard
 
+# Publishing is manual on purpose: the Pages site is not enabled yet, and
+# `actions/configure-pages` fails with "Get Pages site failed" on every push
+# until Settings -> Pages -> Source is set to "GitHub Actions". Once that is
+# done, either keep dispatching this by hand or restore the push trigger.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
